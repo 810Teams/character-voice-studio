@@ -1,0 +1,68 @@
+body{overflow:auto;min-height:100vh;display:grid;place-items:center;padding:26px 24px;background:radial-gradient(ellipse at 50% -18%,#242039 0,transparent 62%),var(--bg)}
+[hidden]{display:none!important}
+svg{width:21px;height:21px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.setup{width:min(654px,100%);min-width:0}
+.brand{display:flex;align-items:center;gap:11px;font-size:19px;font-weight:650;letter-spacing:-.4px;margin:0 0 21px 2px}
+.mark,.glyph{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:12px;background:var(--tint);color:var(--light)}
+.mark{color:#1b192d;background:linear-gradient(135deg,#c0a6ff 10%,#86e4d3)}
+.mark svg{stroke-width:2.25;width:23px;height:23px}
+.sheet,dialog{border:1px solid var(--line);border-radius:20px;padding:28px 31px;background:var(--panel);box-shadow:0 18px 75px #0002}
+.intro p,dialog p{margin-top:8px;color:var(--soft);font-size:15px;line-height:1.55}
+#components{border-block:1px solid var(--line);margin-top:22px}
+.component,.line,.footer,.actions{display:flex;align-items:center;gap:12px}
+.component{min-height:72px}
+.component+.component{border-top:1px solid var(--line)}
+.component .name{flex:1;min-width:0;display:grid;gap:3px}
+.name strong{font-weight:600;font-size:15px}
+.name span,.fine,details{color:var(--muted);font-size:13px;line-height:1.45}
+.size{width:88px;text-align:right;font-weight:550;color:var(--soft)}
+.component.complete .size,#percent{color:var(--teal)}
+.component.complete .glyph{background:#243737;color:var(--teal)}
+.component.current .size{color:var(--light)}
+#engineChoice{width:148px;padding:8px 10px;font-size:14px}
+.line,.footer{justify-content:space-between}
+#meter,#disk,#problem{margin-top:18px}
+#disk{color:var(--soft)}
+#problem{color:#ffd5b0;line-height:1.55;background:#3f312a;border:1px solid #694f3a;padding:11px 14px;border-radius:10px;overflow-wrap:anywhere;user-select:text}
+#activity{font-weight:550;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#percent{font-weight:600;flex:none}
+#amount,#speed,.size,#percent{font-variant-numeric:tabular-nums}
+#amount{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#speed{white-space:nowrap}
+progress{margin:12px 0 8px;display:block;width:100%;border:0;appearance:none;height:8px;border-radius:8px;overflow:hidden;background:#343644}
+progress::-webkit-progress-bar{background:#343644}
+progress::-webkit-progress-value{background:linear-gradient(90deg,#b49cff,#85dcd2);border-radius:8px}
+progress:indeterminate{background:linear-gradient(90deg,#343644 35%,#9185c9 50%,#343644 65%);background-size:250% 100%;animation:pulse 1.8s infinite linear}
+progress:indeterminate::-webkit-progress-bar{background:none}
+@keyframes pulse{from{background-position:125% 0}to{background-position:-25% 0}}
+.footer{margin-top:23px;flex-wrap:wrap}
+.footer button{font-size:15px;min-height:43px;padding-inline:17px}
+#defer{color:var(--soft);margin-left:-13px}
+.actions{gap:9px;margin-left:auto;justify-content:flex-end}
+#primary{background:var(--accent);color:#211c36;font-weight:650;border-color:#c1b0fc}
+#primary:hover{background:#c7b7ff}
+#primary svg{height:19px;width:19px;stroke-width:2}
+#cancel,#back,#verify{background:#292b37;border:1px solid #393b49}
+#cancel:hover,#back:hover,#verify:hover{background:#373a47}
+details{margin:17px 3px 0}
+summary{display:list-item;cursor:pointer;width:fit-content}
+summary:hover{color:var(--text)}
+details p{margin:9px 0 0;line-height:1.65;max-width:620px}
+dialog{width:min(440px,90vw);color:var(--text)}
+dialog::backdrop{background:#06070ccc}
+dialog .actions{margin-top:24px}
+#discard{background:var(--danger);color:#331c25}
+@media(max-height:680px),(max-width:660px){
+  body{padding:16px}
+  .sheet{padding:20px 23px}
+  .brand{margin:0 0 14px}
+  .mark,.glyph{height:33px;width:33px;border-radius:10px}
+  h1{font-size:25px}
+  .component{min-height:61px;gap:9px}
+  #components,.footer{margin-top:16px}
+  #meter,#disk,#problem,details{margin-top:12px}
+  .footer button{font-size:14px;padding-inline:12px;min-height:39px}
+  .size{width:77px}
+}
+@media(max-width:555px){.glyph{display:none}#engineChoice{width:133px;font-size:13px}.sheet{padding:16px}.component{padding-block:10px}.footer{gap:4px}.actions{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){progress:indeterminate{animation:none}}

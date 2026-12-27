@@ -1,0 +1,101 @@
+# Allow only the reviewed sources, documentation, four public screenshots and license.
+# The release builder also reads the exact file exceptions below. No wildcards in exceptions.
+# Everything else stays local, including environments, models, tools, DLLs, EXEs,
+# settings, private Resources, Assets, Works, Trash, logs, caches and backups.
+# Check the staged list before sharing. This does not remove previously tracked data.
+
+# Ignore files at every depth, even inside a directory named like an allowed file.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/THIRD_PARTY_NOTICES.md
+!/docs/
+/docs/*
+!/docs/install.md
+!/docs/voices.md
+!/docs/build.md
+!/docs/screenshots/
+/docs/screenshots/*
+!/docs/screenshots/exports.png
+!/docs/screenshots/readings.png
+!/docs/screenshots/record.png
+!/docs/screenshots/samples.png
+!/Build.ps1
+!/Build-Installer.ps1
+
+!/installer/
+/installer/*
+!/installer/build.py
+!/installer/setup.nsi
+!/Setup.ps1
+!/New voice line.cmd
+
+!/App/
+/App/*
+# /App/* also excludes models, Engine, Python, Assets, Works, Resources, backups,
+# .cache, bin, logs and all local settings, including future files in those folders.
+!/App/requirements.lock
+!/App/requirements-qa.lock
+
+!/App/tools/
+/App/tools/*
+!/App/tools/check_setup.py
+!/App/tools/check_devices.py
+!/App/tools/check_work.py
+!/App/tools/devices.py
+!/App/tools/drive_library.py
+!/App/tools/export_folders.py
+!/App/tools/check_export_folders.py
+!/App/tools/fetch_models.py
+!/App/tools/downloads.py
+!/App/tools/check_downloads.py
+!/App/tools/engine_setup.py
+!/App/tools/resource_setup.py
+!/App/tools/models.lock.json
+!/App/tools/runtime.lock.json
+!/App/tools/library_fixture.py
+!/App/tools/library_store.py
+!/App/tools/line.py
+!/App/tools/listenback.py
+!/App/tools/master.py
+!/App/tools/mp3_notes.py
+!/App/tools/preferences.py
+!/App/tools/render.py
+!/App/tools/reference_audio.py
+!/App/tools/check_combine.py
+!/App/tools/studio_api.py
+!/App/tools/studio_paths.py
+!/App/tools/studio.pyw
+!/App/tools/transcribe.py
+!/App/tools/voicebank.py
+!/App/tools/work_transfer.py
+
+!/App/tools/desktop/
+/App/tools/desktop/*
+!/App/tools/desktop/Studio.cs
+!/App/tools/desktop/FolderWindow.cs
+!/App/tools/desktop/Launcher.cs
+!/App/tools/desktop/Version.cs
+
+!/App/tools/ui/
+/App/tools/ui/*
+!/App/tools/ui/index.html
+!/App/tools/ui/resources.html
+!/App/tools/ui/resources.css
+!/App/tools/ui/resources.js
+!/App/tools/ui/resource-checks.js
+!/App/tools/ui/studio.js
+!/App/tools/ui/studio.css
+!/App/tools/ui/media.js
+!/App/tools/ui/media.css
+!/App/tools/ui/samples.js
+!/App/tools/ui/combine.js
+!/App/tools/ui/samples.css
+!/App/tools/ui/settings.js
+!/App/tools/ui/settings.css
+!/App/tools/ui/drive.js
+!/App/tools/ui/folders.js
+!/App/tools/ui/folders.css
+!/App/tools/ui/transfer.js
+!/App/tools/ui/checks.js

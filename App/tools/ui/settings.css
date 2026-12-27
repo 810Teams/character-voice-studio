@@ -1,0 +1,42 @@
+.settingsTabs{width:100%;padding:5px}
+.settingsTabs button{min-height:36px}
+.settingsPage{min-width:0;grid-template-columns:minmax(0,1fr)}
+.settingsPage .spread h3{font-size:16px}
+.settingsPage .spread:last-of-type h3{font-size:15px}
+.locationList{display:grid;gap:6px;min-width:0}
+.locationRow,.localLocation,.pathEmpty,.transferCard,.transferSummary{background:var(--input);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.locationRow{width:100%;text-align:left;white-space:normal;gap:8px;padding:10px 11px}
+.locationRow .row{flex-wrap:wrap;gap:4px 10px}
+.locationRow .row small{font-size:12px}
+.locationRow .icon{flex:none;width:32px;height:32px}
+.locIcon{display:grid;place-items:center;flex:none;border-radius:10px;color:var(--accent);background:var(--tint);width:35px;height:35px;margin-right:3px}
+#excludedFolders .locIcon{color:var(--soft);background:#292c39}
+.locationRow small.break,.localLocation small.break{display:block;margin-top:3px;font-weight:400;font-size:12px;line-height:1.4}
+.pathEmpty{border-style:dashed;text-align:center;color:var(--muted);padding:16px}
+.deviceSettings{min-width:0;margin-top:6px}
+.deviceSettings fieldset{min-width:0;padding:0;border:0;margin:0}
+.deviceSettings legend{font-size:16px;font-weight:610;letter-spacing:-.025em;padding:0 0 9px}
+.deviceSettings>small{display:block;margin:7px 0 0}
+.deviceChoice{display:flex;align-items:center;gap:12px;cursor:pointer;padding:12px 14px;margin:0;border-radius:11px;border:1px solid var(--line);background:var(--input)}
+.deviceChoice+.deviceChoice{margin-top:6px}
+.deviceChoice:hover{border-color:#646578}
+.deviceChoice:has(:checked){background:var(--tint);border-color:#75669d;color:var(--text)}
+.deviceChoice:has(:focus-visible){outline:2px solid var(--light);outline-offset:1px}
+.deviceChoice input{margin:0;padding:0;width:15px;height:15px;flex:none;accent-color:var(--accent)}
+.deviceChoice .deviceType{width:52px;text-align:center;border-radius:6px;background:#ffffff0c;line-height:23px;letter-spacing:.35px;font-size:11.5px;color:var(--muted)}
+.deviceChoice:has(:checked) .deviceType{color:var(--light);background:#b8a5ff20}
+.deviceChoice .small{font-weight:400}
+#settingsIssue{overflow-wrap:anywhere;user-select:text}
+#pop:has(.settingsPage) .settingsFoot{position:sticky;z-index:1;bottom:-25px;background:var(--panel);padding:14px 0 22px;margin:0 0 -22px;border-top:1px solid var(--line)}
+.transferCard{align-items:center;gap:14px;padding:16px}
+.transferCard p,.transferSummary p{margin-top:5px}
+.transferCard .btn,.transferCard .solid{min-width:120px}
+.transferSummary .spread+.spread{border-top:1px solid var(--line);padding-top:9px;margin-top:9px}
+.transferSummary b{font-variant-numeric:tabular-nums}
+@media(max-height:750px){
+#pop:has(.settingsPage){padding-top:15px;padding-bottom:15px}
+#pop:has(.settingsPage) .heading{margin-bottom:10px}
+#pop:has(.settingsPage) .dialogbody,.settingsPage{gap:9px}
+#pop:has(.settingsPage) .settingsFoot{bottom:-15px;padding:9px 0 13px;margin-bottom:-13px}
+.locationRow{padding:7px 10px}
+}
